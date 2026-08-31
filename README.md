@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sachin M S
 
-### Aspiring Software Developer | Python & Django | Generative AI
+### Aspiring Software Developer | Python  | Generative AI
 
 I'm an aspiring software developer focused on building practical applications and learning modern technologies through hands-on projects.
 
