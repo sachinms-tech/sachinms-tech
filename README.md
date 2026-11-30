@@ -21,22 +21,6 @@ An AI-powered career assistance web application built with **Python, Django, and
 
 🔗 [View CareerAI on GitHub](https://github.com/sachinms-tech/CareerAI)
 
-## 💻 Other Projects
-
-### 🎒 SkyScanner Backpack Task
-
-A practical web development project built as part of a technical task, focused on implementing application functionality and developing hands-on programming experience.
-
-🔗 [View Project on GitHub](https://github.com/sachinms-tech/skyscanner-backpack-task)
-
-## 🛠️ Technologies & Skills
-
-- 🐍 Python
-- 🌐 Django
-- 🤖 Generative AI
-- ✨ Google Gemini
-- 🧩 HTML & CSS
-- 🔧 Git & GitHub
 
 ## 📚 Currently Learning
 
